@@ -1,6 +1,8 @@
 # Gravy Run — A Turkey's Thanksgiving Escape
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-ff6b35)](https://make.fun/?ref=wt28nn7m)
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/riskiozora12/makefun-turkey-run-game-01/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/riskiozora12/makefun-turkey-run-game-01/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 
 A top-down escape game. Thanksgiving is coming, and you are the turkey.
 Outrun the farmer through the farmyard, the barn and the kitchen, dodge the
